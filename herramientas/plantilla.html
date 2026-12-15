@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141B38">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="CampusIA EMOTION: one interactive learning app per course of the Erasmus Mundus Master in Skin Health and Care (UPO · UMH · UNamur). Runs in the browser, open source and citable with a DOI.">
+<title>CampusIA EMOTION · Learning apps for the Master in Skin Health and Care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+{{CSS}}
+/* ── Paleta EMOTION (sustituye a la de UNPHU) ── */
+:root{--tinta:#141B38;--acero:#434960;--gris:#4E556B;--papel:#F4F6FB;--linea:#D9DEEA;--linea-2:#E7EBF3;--verde:#95AEDA;--verde-osc:#34457F;--verde-claro:#B9CBEA;--brasa:#95AEDA;--brasa-osc:#34457F;--violeta:#6B4FA8}
+.hero{background:radial-gradient(600px 300px at 92% 10%,rgba(149,174,218,.50),transparent 70%),radial-gradient(500px 260px at 55% 110%,rgba(107,79,168,.45),transparent 70%),var(--tinta)}
+.buscar:focus-within{box-shadow:0 0 0 3px rgba(52,69,127,.25)}
+.btn.pri:hover{background:#26346A}
+.chip.ok{background:#E4EAF7;color:#26346A}.chip.prep{background:#F1ECFA;color:#4E3687}.chip.sede{background:#EEF0F5;color:#3A3F55}
+.clave{--doc:#34457F}.clave code{background:#ECEFF6}
+.peldano:nth-child(2){background:#EAEFF9;border-color:#D3DCEF}.peldano:nth-child(3){background:#D6E0F3;border-color:#BCCBE8}.peldano:nth-child(4){background:var(--doc);border-color:var(--doc)}.peldano:nth-child(4) p,.peldano:nth-child(4) small{color:#E6EBF7}
+.logo-m{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(135deg,#95AEDA,#6B4FA8);color:#fff;font:800 17px var(--display)}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.filtros button{font:600 13.5px var(--texto);border:1.5px solid var(--linea);background:#fff;color:var(--acero);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}.filtros button[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.grupo{margin:26px 0 12px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.grupo h3{margin:0;font:800 20px var(--display)}.grupo span{color:var(--gris);font-size:14px}
+.btn[aria-disabled="true"]{opacity:.6;cursor:not-allowed}
+.autores li.dev b{color:var(--violeta)}
+.diseno{margin:34px 0 0;background:#fff;border:1px solid var(--linea-2);border-radius:var(--r);padding:22px 24px;box-shadow:var(--sombra)}.diseno h2{margin:0 0 8px;font:800 22px var(--display)}.diseno ol{margin:10px 0 0;padding-left:1.2em;display:grid;gap:6px;font-size:15px;color:#24304F}.diseno p{margin:8px 0 0;font-size:14.5px;color:#33405F}.diseno a{color:var(--verde-osc)}
+.aviso{margin-top:6px}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+</svg>
+<header class="top"><div class="wrap"><a class="logo" href="./" aria-label="CampusIA EMOTION"><span class="logo-m" aria-hidden="true">E</span><span>Campus<em>IA</em> EMOTION</span></a>
+<label class="sr" for="lang" data-t="idioma">Language</label><select id="lang" class="lang"><option value="en">English</option><option value="es">Español</option><option value="pt">Português</option></select></div></header>
+<main class="wrap">
+<section class="hero">
+  <p class="eyebrow" data-t="eyebrow">Erasmus Mundus Joint Master in Skin Health and Care · UPO · UMH · UNamur</p>
+  <h1 data-t="h1" data-html>A learning app for <em>every course</em> of the master</h1>
+  <p class="lede" data-t="lede">Interactive tools built with the teaching staff from each course syllabus: guided problems, simulations, spaced practice and a structured AI tutor. They run in the browser with nothing to install, and they are open and citable.</p>
+  <ul class="puntos"><li><svg class="i"><use href="#i-check"/></svg><span data-t="p1">Works without an AI key</span></li><li><svg class="i"><use href="#i-check"/></svg><span data-t="p2">English, Spanish and Portuguese</span></li><li><svg class="i"><use href="#i-check"/></svg><span data-t="p3">Your data stays in your browser</span></li><li><svg class="i"><use href="#i-check"/></svg><span data-t="p4">Open source (MIT) with a Zenodo DOI</span></li></ul>
+</section>
+<div class="bar"><h2 data-t="apps">Courses</h2><label class="buscar"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><span class="sr" data-t="buscarL">Search</span><input id="q" type="search" autocomplete="off" placeholder="Search by course, code or lecturer"></label></div>
+<div class="filtros" role="group" aria-label="Filter" id="filtros"></div>
+<div id="lista" aria-live="polite"></div>
+<section class="diseno" aria-labelledby="dz">
+  <h2 id="dz" data-t="dzT">How the AI is used: a structured tutor, not an open chat</h2>
+  <p data-t="dz0">Every app follows the design of the Harvard randomised trial in which students learned more, in less time, with a structured AI tutor than in an active-learning class (Kestin et al., 2025):</p>
+  <ol>
+    <li data-t="dz1">The tutor takes you through each problem one step at a time, in order, and asks before it explains.</li>
+    <li data-t="dz2">Its answers are anchored to worked solutions written and checked in advance, so it does not have to make them up.</li>
+    <li data-t="dz3">Whatever can be checked (answers, calculations, quotes) is checked by the code, not by the AI.</li>
+    <li data-t="dz4">Immediate feedback, your own pace, and a short pre-test and post-test in each lesson so you can see what you learned.</li>
+  </ol>
+  <p data-t="dz5" data-html>Reference: Kestin, G., Miller, K., Klales, A., Milbourne, T. &amp; Ponti, G. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. <i>Scientific Reports</i>, 15, 17458. <a href="https://doi.org/10.1038/s41598-025-97652-6" target="_blank" rel="noopener">doi:10.1038/s41598-025-97652-6</a></p>
+  <p data-t="dz6">Learning data: each app keeps an anonymous record of your practice in your own browser. You can export it voluntarily; nothing is sent anywhere. Any research use requires ethics committee approval and informed consent.</p>
+</section>
+<section class="info" aria-label="Information">
+  <div><h3 data-t="i1t">How do I use them?</h3><p data-t="i1">Open the app of your course and start practising: the problems, simulations and progress tracking work without a key. To switch on the AI tutor, add your own key (OpenAI, Google Gemini or Anthropic Claude); it is stored only in your browser.</p></div>
+  <div><h3 data-t="i2t">Where does the content come from?</h3><p data-t="i2">From the official syllabus of each course (UPO, UMH, UNamur) and the materials of its lecturers, who are co-authors of the app. Anything not in the syllabus is marked as a proposal pending review by the teaching staff.</p></div>
+  <div><h3 data-t="i3t">How do I cite them?</h3><p data-t="i3">Each app has authors with ORCID and a Zenodo DOI. Use the “How to cite” button on its card.</p></div>
+</section>
+</main>
+
+{{CLAVE}}
+<footer class="wrap">
+  <p><span data-t="footDev">Developed by</span> <a href="https://github.com/fborrasumh" target="_blank" rel="noopener">@fborrasumh</a> · Universidad Miguel Hernández de Elche</p>
+  <p class="aviso" data-t="footKey">Your AI key is stored in your browser and never sent to third parties.</p>
+  <p class="aviso" data-t="pie">CampusIA EMOTION is a teaching-innovation initiative by lecturers of the master. It is not an official website of the EMOTION consortium or of its universities. Each application is the responsibility of its authors and is distributed under the MIT licence. They are support tools: they do not replace classes or the lecturers’ judgement.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+/* ══ Catálogo generado por herramientas/build_portal.py desde datos/*.json y datos/profesorado.csv. No editar a mano. ══ */
+const APPS = {{APPS}};
+const GRUPOS = [
+  {id: 'y1s1', en: 'Year 1 · First term', es: 'Curso 1 · Primer semestre', pt: 'Ano 1 · Primeiro semestre', sub: {en: 'Università del Piemonte Orientale (Novara)', es: 'Università del Piemonte Orientale (Novara)', pt: 'Università del Piemonte Orientale (Novara)'}},
+  {id: 'y1s2', en: 'Year 1 · Second term', es: 'Curso 1 · Segundo semestre', pt: 'Ano 1 · Segundo semestre', sub: {en: 'Università del Piemonte Orientale (Novara)', es: 'Università del Piemonte Orientale (Novara)', pt: 'Università del Piemonte Orientale (Novara)'}},
+  {id: 'y2a', en: 'Year 2 · Option A: non-clinical development', es: 'Curso 2 · Opción A: desarrollo no clínico', pt: 'Ano 2 · Opção A: desenvolvimento não clínico', sub: {en: 'Universidad Miguel Hernández (Elche)', es: 'Universidad Miguel Hernández (Elche)', pt: 'Universidad Miguel Hernández (Elche)'}},
+  {id: 'y2b', en: 'Year 2 · Option B: clinical development', es: 'Curso 2 · Opción B: desarrollo clínico', pt: 'Ano 2 · Opção B: desenvolvimento clínico', sub: {en: 'Université de Namur', es: 'Université de Namur', pt: 'Université de Namur'}},
+  {id: 'tfm', en: 'Year 2 · Final project', es: 'Curso 2 · Trabajo fin de máster', pt: 'Ano 2 · Projeto final', sub: {en: 'Internship and master’s thesis', es: 'Prácticas y trabajo fin de máster', pt: 'Estágio e dissertação'}}
+];
+const T = {
+  en: {}, // el inglés está en el HTML
+  es: {idioma: 'Idioma', eyebrow: 'Máster conjunto Erasmus Mundus en Ciencias en Salud y Cuidado de la Piel · UPO · UMH · UNamur', h1: 'Una app de aprendizaje para <em>cada asignatura</em> del máster', lede: 'Herramientas interactivas creadas con el profesorado a partir de la guía de cada asignatura: problemas guiados, simulaciones, práctica espaciada y un tutor de IA estructurado. Funcionan en el navegador, sin instalar nada, y son abiertas y citables.', p1: 'Funcionan sin clave de IA', p2: 'Inglés, español y portugués', p3: 'Tus datos se quedan en tu navegador', p4: 'Código abierto (MIT) con DOI en Zenodo', apps: 'Asignaturas', buscarL: 'Buscar',
+    dzT: 'Cómo se usa la IA: un tutor estructurado, no un chat abierto', dz0: 'Todas las apps siguen el diseño del ensayo aleatorizado de Harvard en el que el alumnado aprendió más, en menos tiempo, con un tutor de IA estructurado que en una clase de aprendizaje activo (Kestin et al., 2025):', dz1: 'El tutor te lleva por cada problema paso a paso, en orden, y pregunta antes de explicar.', dz2: 'Sus respuestas se apoyan en soluciones resueltas escritas y revisadas de antemano, así que no tiene que inventarlas.', dz3: 'Lo que se puede comprobar (respuestas, cálculos, citas) lo comprueba el código, no la IA.', dz4: 'Feedback inmediato, tu propio ritmo y un pre-test y un post-test breves en cada lección para que veas lo que has aprendido.', dz5: 'Referencia: Kestin, G., Miller, K., Klales, A., Milbourne, T. &amp; Ponti, G. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. <i>Scientific Reports</i>, 15, 17458. <a href="https://doi.org/10.1038/s41598-025-97652-6" target="_blank" rel="noopener">doi:10.1038/s41598-025-97652-6</a>', dz6: 'Datos de aprendizaje: cada app guarda un registro anónimo de tu práctica en tu propio navegador. Puedes exportarlo si quieres; no se envía a ningún sitio. Cualquier uso en investigación requiere la aprobación de un comité de ética y consentimiento informado.',
+    i1t: '¿Cómo se usan?', i1: 'Abre la app de tu asignatura y empieza a practicar: los problemas, las simulaciones y el seguimiento del progreso funcionan sin clave. Para activar el tutor de IA, añade tu propia clave (OpenAI, Google Gemini o Anthropic Claude); se guarda solo en tu navegador.', i2t: '¿De dónde sale el contenido?', i2: 'De la guía oficial de cada asignatura (UPO, UMH, UNamur) y de los materiales de su profesorado, que es coautor de la app. Lo que no está en la guía se marca como propuesta pendiente de revisión por el profesorado.', i3t: '¿Cómo se citan?', i3: 'Cada app tiene autores con ORCID y un DOI de Zenodo. Usa el botón «Cómo citar» de su ficha.',
+    footDev: 'Desarrollado por', footKey: 'Tu clave de IA se guarda en tu navegador y nunca se envía a terceros.', pie: 'CampusIA EMOTION es una iniciativa de innovación docente del profesorado del máster. No es una web oficial del consorcio EMOTION ni de sus universidades. Cada aplicación es responsabilidad de sus autores y se distribuye con licencia MIT. Son herramientas de apoyo: no sustituyen a la clase ni al criterio del profesorado.',
+    abrir: 'Abrir la app', prep: 'En preparación', codigo: 'Código', citar: 'Cómo citar', copiado: 'Cita copiada', doiT: 'DOI en trámite', vacio: 'Ninguna asignatura coincide con la búsqueda.', idiomas: 'en · es · pt', autores: 'Autores', ph: 'Buscar por asignatura, código o profesorado', todas: 'Todas', ects: 'ECTS', asignaturas: 'asignaturas', publicadas: 'publicadas', dev: 'desarrollo'},
+  pt: {idioma: 'Idioma', eyebrow: 'Mestrado conjunto Erasmus Mundus em Saúde e Cuidado da Pele · UPO · UMH · UNamur', h1: 'Uma app de aprendizagem para <em>cada unidade curricular</em> do mestrado', lede: 'Ferramentas interativas criadas com os docentes a partir do programa de cada unidade curricular: problemas guiados, simulações, prática espaçada e um tutor de IA estruturado. Funcionam no navegador, sem instalar nada, e são abertas e citáveis.', p1: 'Funcionam sem chave de IA', p2: 'Inglês, espanhol e português', p3: 'Os seus dados ficam no seu navegador', p4: 'Código aberto (MIT) com DOI no Zenodo', apps: 'Unidades curriculares', buscarL: 'Pesquisar',
+    dzT: 'Como a IA é usada: um tutor estruturado, não um chat aberto', dz0: 'Todas as apps seguem o desenho do ensaio aleatorizado de Harvard em que os estudantes aprenderam mais, em menos tempo, com um tutor de IA estruturado do que numa aula de aprendizagem ativa (Kestin et al., 2025):', dz1: 'O tutor acompanha cada problema passo a passo, por ordem, e pergunta antes de explicar.', dz2: 'As respostas apoiam-se em soluções resolvidas, escritas e revistas previamente, por isso não tem de as inventar.', dz3: 'O que se pode verificar (respostas, cálculos, citações) é verificado pelo código, não pela IA.', dz4: 'Feedback imediato, o seu próprio ritmo e um pré-teste e um pós-teste breves em cada lição para ver o que aprendeu.', dz5: 'Referência: Kestin, G., Miller, K., Klales, A., Milbourne, T. &amp; Ponti, G. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. <i>Scientific Reports</i>, 15, 17458. <a href="https://doi.org/10.1038/s41598-025-97652-6" target="_blank" rel="noopener">doi:10.1038/s41598-025-97652-6</a>', dz6: 'Dados de aprendizagem: cada app guarda um registo anónimo da sua prática no seu próprio navegador. Pode exportá-lo se quiser; nada é enviado. Qualquer uso em investigação exige aprovação de uma comissão de ética e consentimento informado.',
+    i1t: 'Como se usam?', i1: 'Abra a app da sua unidade curricular e comece a praticar: os problemas, as simulações e o acompanhamento do progresso funcionam sem chave. Para ativar o tutor de IA, adicione a sua própria chave (OpenAI, Google Gemini ou Anthropic Claude); fica guardada só no seu navegador.', i2t: 'De onde vem o conteúdo?', i2: 'Do programa oficial de cada unidade curricular (UPO, UMH, UNamur) e dos materiais dos seus docentes, que são coautores da app. O que não consta do programa é assinalado como proposta pendente de revisão pelos docentes.', i3t: 'Como se citam?', i3: 'Cada app tem autores com ORCID e um DOI do Zenodo. Use o botão «Como citar» da sua ficha.',
+    footDev: 'Desenvolvido por', footKey: 'A sua chave de IA fica guardada no seu navegador e nunca é enviada a terceiros.', pie: 'O CampusIA EMOTION é uma iniciativa de inovação pedagógica dos docentes do mestrado. Não é um site oficial do consórcio EMOTION nem das suas universidades. Cada aplicação é da responsabilidade dos seus autores e distribui-se com licença MIT. São ferramentas de apoio: não substituem as aulas nem o critério dos docentes.',
+    abrir: 'Abrir a app', prep: 'Em preparação', codigo: 'Código', citar: 'Como citar', copiado: 'Citação copiada', doiT: 'DOI em curso', vacio: 'Nenhuma unidade curricular corresponde à pesquisa.', idiomas: 'en · es · pt', autores: 'Autores', ph: 'Pesquisar por unidade curricular, código ou docente', todas: 'Todas', ects: 'ECTS', asignaturas: 'unidades curriculares', publicadas: 'publicadas', dev: 'desenvolvimento'}
+};
+const EN = {abrir: 'Open the app', prep: 'In preparation', codigo: 'Code', citar: 'How to cite', copiado: 'Citation copied', doiT: 'DOI pending', vacio: 'No course matches your search.', idiomas: 'en · es · pt', autores: 'Authors', ph: 'Search by course, code or lecturer', todas: 'All', ects: 'ECTS', asignaturas: 'courses', publicadas: 'published', dev: 'development'};
+const $ = id => document.getElementById(id), esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
+let L = (new URLSearchParams(location.search).get('lang')) || (() => { try { return localStorage.getItem('campusia_emotion_lang'); } catch { return null; } })() || 'en'; if (!['en', 'es', 'pt'].includes(L)) L = 'en';
+let G = 'todas';
+const tx = k => (L === 'en' ? EN[k] : T[L][k]) ?? EN[k];
+const ORIG = {}; document.querySelectorAll('[data-t]').forEach(el => ORIG[el.dataset.t] = el.innerHTML);
+function cita(a) {
+  const xs = a.autores.map(x => x.cita), y = L === 'es' ? ' y ' : L === 'pt' ? ' e ' : ' & ';
+  const au = xs.length > 1 ? xs.slice(0, -1).join(', ') + y + xs[xs.length - 1] : xs[0];
+  return `${au} (${a.anio}). ${a.titulo[L] || a.titulo.en} (v${a.version}) [Software]. ${a.doi ? 'https://doi.org/' + a.doi : a.repo}`;
+}
+const n = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+function tarjeta(a) {
+  const pub = !!a.url;
+  return `<article class="app"><div class="app-h"><span class="app-ico" style="--c:${a.color}"><svg class="i"><use href="#i-${pub ? 'target' : 'clock'}"/></svg></span><div><h3>${esc(a.asig[L])}</h3><p class="asig">${esc(a.nombre)} · ${esc(a.ects)} ${esc(tx('ects'))}</p></div></div>
+    <div class="chips"><span class="chip sede">${esc(a.sede)}</span>${pub ? `<span class="chip ok">${esc(tx('idiomas'))}</span>` : `<span class="chip prep">${esc(tx('prep'))}</span>`}</div>
+    ${a.desc && a.desc[L] ? `<p class="desc">${esc(a.desc[L])}</p>` : ''}
+    <ul class="autores" aria-label="${esc(tx('autores'))}">${a.autores.map(x => `<li${x.dev ? ' class="dev"' : ''}><b>${esc(x.n)}</b> · ${esc(x.af)}${x.dev ? ` (${esc(tx('dev'))})` : ''}${x.orcid ? ` · <a href="https://orcid.org/${esc(x.orcid)}" target="_blank" rel="noopener">ORCID ${esc(x.orcid)}</a>` : ''}</li>`).join('')}</ul>
+    ${pub ? `<p class="doi">${a.doi ? `DOI <a href="https://doi.org/${esc(a.doi)}" target="_blank" rel="noopener">${esc(a.doi)}</a>` : esc(tx('doiT'))} · MIT · v${esc(a.version)}</p>` : ''}
+    <div class="acciones">${pub ? `<a class="btn pri" href="${esc(a.url)}" target="_blank" rel="noopener"><svg class="i"><use href="#i-ext"/></svg>${esc(tx('abrir'))}</a><a class="btn" href="${esc(a.repo)}" target="_blank" rel="noopener"><svg class="i"><use href="#i-code"/></svg>${esc(tx('codigo'))}</a><button class="btn" type="button" data-cita="${esc(a.id)}"><svg class="i"><use href="#i-copy"/></svg>${esc(tx('citar'))}</button>` : `<span class="btn" aria-disabled="true"><svg class="i"><use href="#i-clock"/></svg>${esc(tx('prep'))}</span>`}</div></article>`;
+}
+function pinta() {
+  document.documentElement.lang = L; $('lang').value = L;
+  document.querySelectorAll('[data-t]').forEach(el => { const k = el.dataset.t; const v = L === 'en' ? ORIG[k] : T[L][k]; if (v !== undefined) el.innerHTML = el.hasAttribute('data-html') || L === 'en' ? v : esc(v); });
+  $('q').placeholder = tx('ph');
+  document.querySelectorAll('.clave[data-lang]').forEach(sec => { sec.hidden = sec.dataset.lang !== L; });
+  $('filtros').innerHTML = [{id: 'todas'}].concat(GRUPOS).map(g => `<button type="button" data-g="${g.id}" aria-pressed="${G === g.id}">${esc(g.id === 'todas' ? tx('todas') : g[L])}</button>`).join('');
+  const q = n($('q').value.trim());
+  const vis = APPS.filter(a => (G === 'todas' || a.grupo === G) && (!q || n([a.codigo, a.nombre, a.asig.en, a.asig.es, a.asig.pt, a.sede, a.desc ? a.desc[L] : '', a.autores.map(x => x.n).join(' ')].join(' ')).includes(q)));
+  $('lista').innerHTML = vis.length ? GRUPOS.map(g => { const xs = vis.filter(a => a.grupo === g.id); if (!xs.length) return '';
+      const np = xs.filter(a => a.url).length;
+      return `<div class="grupo"><h3>${esc(g[L])}</h3><span>${esc(g.sub[L])} · ${xs.length} ${esc(tx('asignaturas'))} · ${np} ${esc(tx('publicadas'))}</span></div><div class="grid">${xs.map(tarjeta).join('')}</div>`; }).join('')
+    : `<p class="vacio">${esc(tx('vacio'))}</p>`;
+}
+$('lang').onchange = e => { L = e.target.value; try { localStorage.setItem('campusia_emotion_lang', L); } catch {} pinta(); };
+$('q').oninput = pinta;
+document.addEventListener('click', async e => {
+  const f = e.target.closest('[data-g]'); if (f) { G = f.dataset.g; pinta(); const b = document.querySelector(`[data-g="${G}"]`); if (b) b.focus(); return; }
+  const b = e.target.closest('[data-cita]'); if (!b) return; const a = APPS.find(x => x.id === b.dataset.cita), c = cita(a);
+  try { await navigator.clipboard.writeText(c); toast(tx('copiado') + ': ' + c); } catch { prompt(tx('citar'), c); } });
+let _t; function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('on'); clearTimeout(_t); _t = setTimeout(() => t.classList.remove('on'), 5000); }
+document.querySelectorAll(".clave").forEach(sec => {
+  sec.querySelectorAll("[data-tab]").forEach(b => b.addEventListener("click", () => {
+    sec.querySelectorAll("[data-tab]").forEach(x => { const on = x === b; x.setAttribute("aria-selected", on); x.tabIndex = on ? 0 : -1; });
+    sec.querySelectorAll("[data-panel]").forEach(pn => { pn.hidden = pn.dataset.panel !== b.dataset.tab; });
+  }));
+  sec.querySelectorAll("button[data-prov]").forEach(b => b.addEventListener("click", () => {
+    sec.querySelectorAll("button[data-prov]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    sec.querySelectorAll(".escalera").forEach(e => { e.hidden = e.dataset.prov !== b.dataset.prov; });
+  }));
+});
+pinta();
+</script>
+</body></html>

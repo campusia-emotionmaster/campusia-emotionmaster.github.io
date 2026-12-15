@@ -1,0 +1,58 @@
+codigo,nombre,apellidos,rol,afiliacion,orcid,confianza_orcid,fuente_docencia
+8694,Michela,Bosetti,responsable,Università del Piemonte Orientale,0000-0002-3682-8702,alta (afiliación UPO en ORCID),UPO syllabus FA0507
+8694,Dmitry,Lim,docente,Università del Piemonte Orientale,0000-0002-4316-2654,alta (afiliación UPO en ORCID),UPO syllabus FA0507
+8695,Letizia,Fracchia,responsable,Università del Piemonte Orientale,0000-0003-3505-1919,media (único registro; publicaciones con coautores UPO),UPO syllabus FA0510
+8695,Chiara,Porta,docente,Università del Piemonte Orientale,0000-0002-7183-5561,media (único registro con ese nombre; sin afiliación en ORCID),UPO syllabus FA0510
+8696,Maurizio,Rinaldi,responsable,Università del Piemonte Orientale,0000-0003-1346-1634,media (publicaciones compartidas con Fracchia/Morel UPO),UPO syllabus FA0514
+8696,Sarah,Cargnin,docente,Università del Piemonte Orientale,0000-0001-6242-7817,media (único registro; farmacogenética),UPO syllabus FA0514
+8696,Francesco,Barone-Adesi,docente,Università del Piemonte Orientale,0000-0003-1550-436X,alta (afiliación UPO en ORCID),UPO syllabus FA0514
+8697,Mariagrazia,Grilli,responsable,Università del Piemonte Orientale,0000-0001-9165-5827,media (único registro),UPO syllabus FA0515
+8698,Tracey,Pirali,responsable,Università del Piemonte Orientale,0000-0003-3936-4787,media (único registro; química farmacéutica tópica),UPO syllabus FA0519
+8698,Alberto,Minassi,docente,Università del Piemonte Orientale,0000-0002-3640-2912,alta (afiliación UPO en ORCID),UPO syllabus FA0519
+8698,Ubaldina,Galli,docente,Università del Piemonte Orientale,0000-0003-1126-0142,media (único registro),UPO syllabus FA0519
+8699,Silvia,Morel,responsable,Università del Piemonte Orientale,0000-0003-2960-0176,media (publicaciones sobre regulación cosmética),UPO syllabus FA0516 (docentes: no consta)
+8700,Claudio,Jommi,responsable,Università del Piemonte Orientale,0000-0002-2862-2990,media (hay 2 registros; este es el activo, empleo Bocconi)
+8701,Federica,Pollastro,responsable,Università del Piemonte Orientale,0000-0002-0949-2799,media (hay 2 registros; este es el activo),UPO syllabus FA0523 (docentes: no consta)
+8702,Tracey,Pirali,responsable,Università del Piemonte Orientale,0000-0003-3936-4787,media,UPO syllabus FA0526
+8702,Fausto,Chiazza,docente,Università del Piemonte Orientale,0000-0001-7273-0051,alta (afiliación UPO en ORCID),UPO syllabus FA0526
+8703,Alberto,Massarotti,responsable,Università del Piemonte Orientale,0000-0001-9306-8845,alta (afiliación UPO en ORCID),UPO syllabus FA0529
+8703,Riccardo,Miggiano,docente,Università del Piemonte Orientale,0000-0002-2159-3314,alta (afiliación UPO en ORCID),UPO syllabus FA0529
+8704,Lorella,Giovannelli,responsable,Università del Piemonte Orientale,0000-0002-6422-341X,alta (afiliación UPO en ORCID),UPO syllabus FA0530
+8704,Ibrahim,Hanno,docente,Università del Piemonte Orientale,,no encontrado,UPO syllabus FA0530
+8705,Elisa,Zavattaro,responsable,Università del Piemonte Orientale,0000-0003-4537-3014,alta (afiliación UPO en ORCID),UPO syllabus FA0531
+8706,Silvio,Aprile,responsable,Università del Piemonte Orientale,0000-0003-4804-9543,alta (afiliación UPO en ORCID),UPO syllabus FA0532
+8706,Erika,Del Grosso,docente,Università del Piemonte Orientale,0000-0002-2398-5944,alta (afiliación UPO en ORCID),UPO syllabus FA0532
+8707,Federica,Pollastro,responsable,Università del Piemonte Orientale,0000-0002-0949-2799,media,UPO syllabus FA0533
+8708,Asia,Fernández-Carvajal,responsable,Universidad Miguel Hernández de Elche,0000-0003-2741-1427,alta (afiliación UMH en ORCID),Guía UMH 2026-27 validada
+8708,Isabel,Devesa Giner,docente,Universidad Miguel Hernández de Elche,0000-0003-0922-453X,alta (empleo UMH en ORCID),Guía UMH 2026-27 validada
+8708,Magdalena,Nikolaeva-Koleva,docente,Universidad Miguel Hernández de Elche,0000-0002-2617-3108,alta (afiliación UMH en ORCID),Guía UMH 2026-27 validada
+8709,Enrique,Barrajón-Catalán,responsable,Universidad Miguel Hernández de Elche,0000-0001-8113-0795,alta (afiliación UMH en ORCID),Guía UMH 2026-27 validada
+8709,Rocío,Díaz-Puertas,docente,Universidad Miguel Hernández de Elche,0000-0002-3288-5697,alta (afiliación UMH en ORCID),Guía UMH 2026-27 validada
+8709,Vicente,Micol,docente,Universidad Miguel Hernández de Elche,0000-0001-8089-0696,media (único registro; publicaciones dermocosméticas),Guía UMH 2026-27 validada
+8709,Francisco Javier,Álvarez-Martínez,docente externo,Universidad Miguel Hernández de Elche,0000-0002-5275-1282,alta (afiliación UMH en ORCID),Guía UMH 2026-27 validada
+8709,María,Losada-Echeberría,docente externa,Universidad Miguel Hernández de Elche,0000-0002-9083-3692,alta (afiliación UMH en ORCID),Guía UMH 2026-27 validada
+8710,María,Herranz-López,responsable,Universidad Miguel Hernández de Elche,0000-0002-1819-7978,alta (afiliación UMH en ORCID),Guía UMH 2026-27 validada
+8710,Magdalena,Nikolaeva-Koleva,docente,Universidad Miguel Hernández de Elche,0000-0002-2617-3108,alta,Guía UMH 2026-27 validada
+8710,Gregorio,Fernández-Ballester,docente,Universidad Miguel Hernández de Elche,0000-0002-5412-8611,alta (afiliación UMH en ORCID),Guía UMH 2026-27 validada
+8710,Vicente,Micol,docente,Universidad Miguel Hernández de Elche,0000-0001-8089-0696,media,Guía UMH 2026-27 validada
+8710,Enrique,Barrajón-Catalán,docente,Universidad Miguel Hernández de Elche,0000-0001-8113-0795,alta,Guía UMH 2026-27 validada
+8710,Asia,Fernández-Carvajal,docente,Universidad Miguel Hernández de Elche,0000-0003-2741-1427,alta,Guía UMH 2026-27 validada
+8711,Isabel,Devesa Giner,responsable,Universidad Miguel Hernández de Elche,0000-0003-0922-453X,alta,Guía UMH 2026-27 validada
+8711,Magdalena,Nikolaeva-Koleva,docente,Universidad Miguel Hernández de Elche,0000-0002-2617-3108,alta,Guía UMH 2026-27 validada
+8711,Enrique,Barrajón-Catalán,docente,Universidad Miguel Hernández de Elche,0000-0001-8113-0795,alta,Guía UMH 2026-27 validada
+8711,María,Losada-Echeberría,docente externa,Universidad Miguel Hernández de Elche,0000-0002-9083-3692,alta,Guía UMH 2026-27 validada
+8712,Asia,Fernández-Carvajal,responsable,Universidad Miguel Hernández de Elche,0000-0003-2741-1427,alta,Guía UMH 2026-27 validada
+8712,Enrique,Barrajón-Catalán,docente,Universidad Miguel Hernández de Elche,0000-0001-8113-0795,alta,Guía UMH 2026-27 validada
+8713,Asia,Fernández-Carvajal,responsable,Universidad Miguel Hernández de Elche,0000-0003-2741-1427,alta,Guía UMH 2026-27 validada
+8713,Antonio,Bolaños López,docente,Universidad Miguel Hernández de Elche,,no encontrado,Guía UMH 2026-27 validada
+8713,Antonio,Ferrer-Montiel,docente,Universidad Miguel Hernández de Elche,0000-0002-2973-6607,alta (empleo UMH en ORCID),Guía UMH 2026-27 validada
+8714,Asia,Fernández-Carvajal,responsable,Universidad Miguel Hernández de Elche,0000-0003-2741-1427,alta,Guía UMH 2026-27 validada
+8715,Antonio,Ferrer-Montiel,responsable,Universidad Miguel Hernández de Elche,0000-0002-2973-6607,alta,Guía UMH 2026-27 validada
+8715,Asia,Fernández-Carvajal,docente,Universidad Miguel Hernández de Elche,0000-0003-2741-1427,alta,Guía UMH 2026-27 validada
+8715,Enrique,Barrajón-Catalán,docente,Universidad Miguel Hernández de Elche,0000-0001-8113-0795,alta,Guía UMH 2026-27 validada
+8716,Asia,Fernández-Carvajal,responsable,Universidad Miguel Hernández de Elche,0000-0003-2741-1427,alta,Guía UMH 2026-27 validada
+8716,María,Herranz-López,docente,Universidad Miguel Hernández de Elche,0000-0002-1819-7978,alta,Guía UMH 2026-27 validada
+8716,Isabel,Devesa Giner,docente,Universidad Miguel Hernández de Elche,0000-0003-0922-453X,alta,Guía UMH 2026-27 validada
+8716,Magdalena,Nikolaeva-Koleva,docente,Universidad Miguel Hernández de Elche,0000-0002-2617-3108,alta,Guía UMH 2026-27 validada
+8716,Enrique,Barrajón-Catalán,docente,Universidad Miguel Hernández de Elche,0000-0001-8113-0795,alta,Guía UMH 2026-27 validada
+8720,Charlotte,Beaudart,responsable,Université de Namur,0000-0002-0827-5303,alta (afiliación UNamur en ORCID),UNamur MSBMM200 (2025-26)
