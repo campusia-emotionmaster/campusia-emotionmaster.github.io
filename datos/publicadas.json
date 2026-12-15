@@ -1,0 +1,19 @@
+{
+ "8694": {
+  "url": "https://campusia-emotionmaster.github.io/umh8694/",
+  "repo": "https://github.com/campusia-emotionmaster/umh8694",
+  "doi": "10.5281/zenodo.25249341",
+  "version": "1.0.0",
+  "anio": 2026,
+  "titulo": {
+   "en": "umh8694: interactive labs for Anatomy and physiology of the skin and its appendages (EMOTION Erasmus Mundus Master)",
+   "es": "umh8694: interactive labs for Anatomy and physiology of the skin and its appendages (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8694: interactive labs for Anatomy and physiology of the skin and its appendages (EMOTION Erasmus Mundus Master)"
+  },
+  "desc": {
+   "en": "Eight interactive labs: explorable skin section, virtual microscope and simulators of the barrier, thermoregulation, touch, sun and vitamin D, ageing and regeneration. Predict, experiment, explain and practise with challenges marked by code and an adaptive route.",
+   "es": "Ocho laboratorios interactivos: corte de piel explorable, microscopio virtual y simuladores de barrera, termorregulación, tacto, sol y vitamina D, edad y regeneración. Predice, experimenta, explica y practica con retos corregidos por código y una ruta adaptativa.",
+   "pt": "Oito laboratórios interativos: corte de pele explorável, microscópio virtual e simuladores de barreira, termorregulação, tato, sol e vitamina D, idade e regeneração. Preveja, experimente, explique e pratique com desafios corrigidos pelo código e um percurso adaptativo."
+  }
+ }
+}
