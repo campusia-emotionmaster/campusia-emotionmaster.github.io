@@ -1,121 +1,189 @@
 {
  "8694": {
-  "url": "https://campusia-emotionmaster.github.io/umh8694/",
-  "repo": "https://github.com/campusia-emotionmaster/umh8694",
-  "doi": "10.5281/zenodo.25249341",
-  "version": "1.0.0",
   "anio": 2026,
+  "desc": {
+   "en": "Eight interactive labs: explorable skin section, virtual microscope and simulators of the barrier, thermoregulation, touch, sun and vitamin D, ageing and regeneration. Predict, experiment, explain and practise with challenges marked by code and an adaptive route.",
+   "es": "Ocho laboratorios interactivos: corte de piel explorable, microscopio virtual y simuladores de barrera, termorregulación, tacto, sol y vitamina D, edad y regeneración. Predice, experimenta, explica y practica con retos corregidos por código y una ruta adaptativa.",
+   "pt": "Oito laboratórios interativos: corte de pele explorável, microscópio virtual e simuladores de barreira, termorregulação, tato, sol e vitamina D, idade e regeneração. Preveja, experimente, explique e pratique com desafios corrigidos pelo código e um percurso adaptativo."
+  },
+  "doi": "10.5281/zenodo.25249341",
+  "repo": "https://github.com/campusia-emotionmaster/umh8694",
   "titulo": {
    "en": "umh8694: interactive labs for Anatomy and physiology of the skin and its appendages (EMOTION Erasmus Mundus Master)",
    "es": "umh8694: interactive labs for Anatomy and physiology of the skin and its appendages (EMOTION Erasmus Mundus Master)",
    "pt": "umh8694: interactive labs for Anatomy and physiology of the skin and its appendages (EMOTION Erasmus Mundus Master)"
   },
-  "desc": {
-   "en": "Eight interactive labs: explorable skin section, virtual microscope and simulators of the barrier, thermoregulation, touch, sun and vitamin D, ageing and regeneration. Predict, experiment, explain and practise with challenges marked by code and an adaptive route.",
-   "es": "Ocho laboratorios interactivos: corte de piel explorable, microscopio virtual y simuladores de barrera, termorregulación, tacto, sol y vitamina D, edad y regeneración. Predice, experimenta, explica y practica con retos corregidos por código y una ruta adaptativa.",
-   "pt": "Oito laboratórios interativos: corte de pele explorável, microscópio virtual e simuladores de barreira, termorregulação, tato, sol e vitamina D, idade e regeneração. Preveja, experimente, explique e pratique com desafios corrigidos pelo código e um percurso adaptativo."
-  }
+  "url": "https://campusia-emotionmaster.github.io/umh8694/",
+  "version": "1.0.0"
  },
  "8696": {
-  "url": "https://campusia-emotionmaster.github.io/umh8696/",
-  "repo": "https://github.com/campusia-emotionmaster/umh8696",
-  "doi": "10.5281/zenodo.25303810",
-  "version": "1.0.0",
   "anio": 2026,
+  "desc": {
+   "en": "Eight interactive labs: describing data, diagnostic tests, sampling and standard error, p-values and confidence intervals, power, multiple comparisons, meta-analysis and epidemiology with confounding. Simulated data, R code, challenges marked by code and an adaptive route.",
+   "es": "Ocho laboratorios interactivos: describir datos, pruebas diagnósticas, muestreo y error estándar, valor p e intervalos de confianza, potencia, comparaciones múltiples, metanálisis y epidemiología con confusión. Datos simulados, código en R, retos corregidos por código y una ruta adaptativa.",
+   "pt": "Oito laboratórios interativos: descrever dados, testes diagnósticos, amostragem e erro-padrão, valor de p e intervalos de confiança, potência, comparações múltiplas, meta-análise e epidemiologia com confusão. Dados simulados, código em R, desafios corrigidos pelo código e um percurso adaptativo."
+  },
+  "doi": "10.5281/zenodo.25303810",
+  "repo": "https://github.com/campusia-emotionmaster/umh8696",
   "titulo": {
    "en": "umh8696: interactive labs for Statistics, data analysis and epidemiology (EMOTION Erasmus Mundus Master)",
    "es": "umh8696: interactive labs for Statistics, data analysis and epidemiology (EMOTION Erasmus Mundus Master)",
    "pt": "umh8696: interactive labs for Statistics, data analysis and epidemiology (EMOTION Erasmus Mundus Master)"
   },
-  "desc": {
-   "en": "Eight interactive labs: describing data, diagnostic tests, sampling and standard error, p-values and confidence intervals, power, multiple comparisons, meta-analysis and epidemiology with confounding. Simulated data, R code, challenges marked by code and an adaptive route.",
-   "es": "Ocho laboratorios interactivos: describir datos, pruebas diagnósticas, muestreo y error estándar, valor p e intervalos de confianza, potencia, comparaciones múltiples, metanálisis y epidemiología con confusión. Datos simulados, código en R, retos corregidos por código y una ruta adaptativa.",
-   "pt": "Oito laboratórios interativos: descrever dados, testes diagnósticos, amostragem e erro-padrão, valor de p e intervalos de confiança, potência, comparações múltiplas, meta-análise e epidemiologia com confusão. Dados simulados, código em R, desafios corrigidos pelo código e um percurso adaptativo."
-  }
+  "url": "https://campusia-emotionmaster.github.io/umh8696/",
+  "version": "1.0.0"
  },
  "8708": {
-  "url": "https://campusia-emotionmaster.github.io/umh8708/",
-  "repo": "https://github.com/campusia-emotionmaster/umh8708",
-  "doi": "10.5281/zenodo.25304911",
-  "version": "1.0.0",
   "anio": 2026,
+  "desc": {
+   "en": "Eight interactive labs: high-throughput assays, the screening funnel, dose–response, combinatorial libraries, release and delivery, a simplified model of patentability, repositioning and pricing. Simulated data, R code, challenges marked by code and an adaptive route.",
+   "es": "Ocho laboratorios interactivos: ensayos de alto rendimiento, embudo de cribado, dosis–respuesta, bibliotecas combinatorias, liberación y vehiculización, un modelo simplificado de patentabilidad, reposicionamiento y precio. Datos simulados, código en R, retos corregidos por código y una ruta adaptativa.",
+   "pt": "Oito laboratórios interativos: ensaios de alto rendimento, funil de rastreio, dose–resposta, bibliotecas combinatórias, libertação e veiculação, um modelo simplificado de patenteabilidade, reposicionamento e preço. Dados simulados, código R, desafios corrigidos pelo código e um percurso adaptativo."
+  },
+  "doi": "10.5281/zenodo.25304911",
+  "repo": "https://github.com/campusia-emotionmaster/umh8708",
   "titulo": {
    "en": "umh8708: interactive labs for Development of new skin care products (EMOTION Erasmus Mundus Master)",
    "es": "umh8708: interactive labs for Development of new skin care products (EMOTION Erasmus Mundus Master)",
    "pt": "umh8708: interactive labs for Development of new skin care products (EMOTION Erasmus Mundus Master)"
   },
-  "desc": {
-   "en": "Eight interactive labs: high-throughput assays, the screening funnel, dose–response, combinatorial libraries, release and delivery, a simplified model of patentability, repositioning and pricing. Simulated data, R code, challenges marked by code and an adaptive route.",
-   "es": "Ocho laboratorios interactivos: ensayos de alto rendimiento, embudo de cribado, dosis–respuesta, bibliotecas combinatorias, liberación y vehiculización, un modelo simplificado de patentabilidad, reposicionamiento y precio. Datos simulados, código en R, retos corregidos por código y una ruta adaptativa.",
-   "pt": "Oito laboratórios interativos: ensaios de alto rendimento, funil de rastreio, dose–resposta, bibliotecas combinatórias, libertação e veiculação, um modelo simplificado de patenteabilidade, reposicionamento e preço. Dados simulados, código R, desafios corrigidos pelo código e um percurso adaptativo."
-  }
+  "url": "https://campusia-emotionmaster.github.io/umh8708/",
+  "version": "1.0.0"
  },
  "8709": {
-  "url": "https://campusia-emotionmaster.github.io/umh8709/",
-  "repo": "https://github.com/campusia-emotionmaster/umh8709",
-  "doi": "10.5281/zenodo.25336409",
-  "version": "1.0.0",
   "anio": 2026,
+  "desc": {
+   "en": "Eight interactive labs: calibration and limits, UV-Vis spectroscopy, chromatography, rheology, traces and conformity, sample preparation and matrix effect, quality control and a regulatory map. Simulated data, R code, challenges marked by code and an adaptive route.",
+   "es": "Ocho laboratorios interactivos: calibración y límites, espectroscopía UV-Vis, cromatografía, reología, trazas y conformidad, preparación de muestra y efecto matriz, control de calidad y un mapa normativo. Datos simulados, código en R, retos corregidos por código y una ruta adaptativa.",
+   "pt": "Oito laboratórios interativos: calibração e limites, espectroscopia UV-Vis, cromatografia, reologia, vestígios e conformidade, preparação da amostra e efeito de matriz, controlo de qualidade e um mapa normativo. Dados simulados, código R, desafios corrigidos pelo código e um percurso adaptativo."
+  },
+  "doi": "10.5281/zenodo.25336409",
+  "repo": "https://github.com/campusia-emotionmaster/umh8709",
   "titulo": {
    "en": "umh8709: interactive labs for Analytical techniques for skincare products and ingredients (EMOTION Erasmus Mundus Master)",
    "es": "umh8709: interactive labs for Analytical techniques for skincare products and ingredients (EMOTION Erasmus Mundus Master)",
    "pt": "umh8709: interactive labs for Analytical techniques for skincare products and ingredients (EMOTION Erasmus Mundus Master)"
   },
-  "desc": {
-   "en": "Eight interactive labs: calibration and limits, UV-Vis spectroscopy, chromatography, rheology, traces and conformity, sample preparation and matrix effect, quality control and a regulatory map. Simulated data, R code, challenges marked by code and an adaptive route.",
-   "es": "Ocho laboratorios interactivos: calibración y límites, espectroscopía UV-Vis, cromatografía, reología, trazas y conformidad, preparación de muestra y efecto matriz, control de calidad y un mapa normativo. Datos simulados, código en R, retos corregidos por código y una ruta adaptativa.",
-   "pt": "Oito laboratórios interativos: calibração e limites, espectroscopia UV-Vis, cromatografia, reologia, vestígios e conformidade, preparação da amostra e efeito de matriz, controlo de qualidade e um mapa normativo. Dados simulados, código R, desafios corrigidos pelo código e um percurso adaptativo."
-  }
+  "url": "https://campusia-emotionmaster.github.io/umh8709/",
+  "version": "1.0.0"
  },
  "8710": {
-  "url": "https://campusia-emotionmaster.github.io/umh8710/",
-  "repo": "https://github.com/campusia-emotionmaster/umh8710",
-  "doi": "10.5281/zenodo.25337479",
-  "version": "1.0.0",
   "anio": 2026,
+  "desc": {
+   "en": "Eight interactive labs: assay design and statistics, antioxidant capacity, enzyme assays, cell culture, viability and cytotoxicity, in silico prediction, neurocosmetics and molecular biology. Simulated data, R code, challenges marked by code and an adaptive route.",
+   "es": "Ocho laboratorios interactivos: diseño del ensayo y estadística, capacidad antioxidante, ensayos enzimáticos, cultivo celular, viabilidad y citotoxicidad, predicción in silico, neurocosmética y biología molecular. Datos simulados, código en R, retos corregidos por código y una ruta adaptativa.",
+   "pt": "Oito laboratórios interativos: desenho do ensaio e estatística, capacidade antioxidante, ensaios enzimáticos, cultura celular, viabilidade e citotoxicidade, previsão in silico, neurocosmética e biologia molecular. Dados simulados, código R, desafios corrigidos pelo código e um percurso adaptativo."
+  },
+  "doi": "10.5281/zenodo.25337479",
+  "repo": "https://github.com/campusia-emotionmaster/umh8710",
   "titulo": {
    "en": "umh8710: interactive labs for In vitro skin models for testing and evaluation (EMOTION Erasmus Mundus Master)",
    "es": "umh8710: interactive labs for In vitro skin models for testing and evaluation (EMOTION Erasmus Mundus Master)",
    "pt": "umh8710: interactive labs for In vitro skin models for testing and evaluation (EMOTION Erasmus Mundus Master)"
   },
-  "desc": {
-   "en": "Eight interactive labs: assay design and statistics, antioxidant capacity, enzyme assays, cell culture, viability and cytotoxicity, in silico prediction, neurocosmetics and molecular biology. Simulated data, R code, challenges marked by code and an adaptive route.",
-   "es": "Ocho laboratorios interactivos: diseño del ensayo y estadística, capacidad antioxidante, ensayos enzimáticos, cultivo celular, viabilidad y citotoxicidad, predicción in silico, neurocosmética y biología molecular. Datos simulados, código en R, retos corregidos por código y una ruta adaptativa.",
-   "pt": "Oito laboratórios interativos: desenho do ensaio e estatística, capacidade antioxidante, ensaios enzimáticos, cultura celular, viabilidade e citotoxicidade, previsão in silico, neurocosmética e biologia molecular. Dados simulados, código R, desafios corrigidos pelo código e um percurso adaptativo."
-  }
+  "url": "https://campusia-emotionmaster.github.io/umh8710/",
+  "version": "1.0.0"
  },
  "8711": {
-  "url": "https://campusia-emotionmaster.github.io/umh8711/",
-  "repo": "https://github.com/campusia-emotionmaster/umh8711",
-  "doi": "10.5281/zenodo.25535929",
-  "version": "1.0.0",
   "anio": 2026,
+  "desc": {
+   "en": "Eight interactive labs: toxicological profile and margin of safety, phototoxicity, genotoxicity, irritation and sensitisation, dermal absorption, in vivo evaluation, in silico methods and validation of assays. Simulated data, R code, challenges marked by code and an adaptive route; teaching models, not regulatory advice.",
+   "es": "Ocho laboratorios interactivos: perfil toxicológico y margen de seguridad, fototoxicidad, genotoxicidad, irritación y sensibilización, absorción dérmica, evaluación in vivo, métodos in silico y validación de ensayos. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes, no asesoría regulatoria.",
+   "pt": "Oito laboratórios interativos: perfil toxicológico e margem de segurança, fototoxicidade, genotoxicidade, irritação e sensibilização, absorção dérmica, avaliação in vivo, métodos in silico e validação de ensaios. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos, não aconselhamento regulatório."
+  },
+  "doi": "10.5281/zenodo.25535929",
+  "repo": "https://github.com/campusia-emotionmaster/umh8711",
   "titulo": {
    "en": "umh8711: interactive labs for Safety evaluation (EMOTION Erasmus Mundus Master)",
    "es": "umh8711: interactive labs for Safety evaluation (EMOTION Erasmus Mundus Master)",
    "pt": "umh8711: interactive labs for Safety evaluation (EMOTION Erasmus Mundus Master)"
   },
-  "desc": {
-   "en": "Eight interactive labs: toxicological profile and margin of safety, phototoxicity, genotoxicity, irritation and sensitisation, dermal absorption, in vivo evaluation, in silico methods and validation of assays. Simulated data, R code, challenges marked by code and an adaptive route; teaching models, not regulatory advice.",
-   "es": "Ocho laboratorios interactivos: perfil toxicológico y margen de seguridad, fototoxicidad, genotoxicidad, irritación y sensibilización, absorción dérmica, evaluación in vivo, métodos in silico y validación de ensayos. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes, no asesoría regulatoria.",
-   "pt": "Oito laboratórios interativos: perfil toxicológico e margem de segurança, fototoxicidade, genotoxicidade, irritação e sensibilização, absorção dérmica, avaliação in vivo, métodos in silico e validação de ensaios. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos, não aconselhamento regulatório."
-  }
+  "url": "https://campusia-emotionmaster.github.io/umh8711/",
+  "version": "1.0.0"
  },
  "8712": {
-  "url": "https://campusia-emotionmaster.github.io/umh8712/",
-  "repo": "https://github.com/campusia-emotionmaster/umh8712",
-  "doi": "10.5281/zenodo.25537991",
-  "version": "1.0.0",
   "anio": 2026,
+  "desc": {
+   "en": "Eight interactive labs: market trends, organ-on-a-chip, hypotheses and experimental design, artificial intelligence, formulation optimisation, nanotechnology, release of the active and the skin microbiome. Simulated data, R code, challenges marked by code and an adaptive route; teaching models, not regulatory advice.",
+   "es": "Ocho laboratorios interactivos: tendencias del mercado, órgano en un chip, hipótesis y diseño experimental, inteligencia artificial, optimización de la formulación, nanotecnología, liberación del activo y microbioma de la piel. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes, no asesoría regulatoria.",
+   "pt": "Oito laboratórios interativos: tendências do mercado, órgão num chip, hipóteses e desenho experimental, inteligência artificial, otimização da formulação, nanotecnologia, libertação do ativo e microbioma da pele. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos, não aconselhamento regulatório."
+  },
+  "doi": "10.5281/zenodo.25537991",
+  "repo": "https://github.com/campusia-emotionmaster/umh8712",
   "titulo": {
    "en": "umh8712: interactive labs for New technologies in skin care product design and development (EMOTION Erasmus Mundus Master)",
    "es": "umh8712: interactive labs for New technologies in skin care product design and development (EMOTION Erasmus Mundus Master)",
    "pt": "umh8712: interactive labs for New technologies in skin care product design and development (EMOTION Erasmus Mundus Master)"
   },
+  "url": "https://campusia-emotionmaster.github.io/umh8712/",
+  "version": "1.0.0"
+ },
+ "8713": {
+  "anio": 2026,
   "desc": {
-   "en": "Eight interactive labs: market trends, organ-on-a-chip, hypotheses and experimental design, artificial intelligence, formulation optimisation, nanotechnology, release of the active and the skin microbiome. Simulated data, R code, challenges marked by code and an adaptive route; teaching models, not regulatory advice.",
-   "es": "Ocho laboratorios interactivos: tendencias del mercado, órgano en un chip, hipótesis y diseño experimental, inteligencia artificial, optimización de la formulación, nanotecnología, liberación del activo y microbioma de la piel. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes, no asesoría regulatoria.",
-   "pt": "Oito laboratórios interativos: tendências do mercado, órgão num chip, hipóteses e desenho experimental, inteligência artificial, otimização da formulação, nanotecnologia, libertação do ativo e microbioma da pele. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos, não aconselhamento regulatório."
-  }
+   "en": "Six interactive labs: forms of protection, patent claims, patent search, filing deadlines, company finances, and investment rounds with valuation, NPV and IRR. Simulated data, R code, challenges marked by code and an adaptive route; teaching models, not legal or financial advice.",
+   "es": "Seis laboratorios interactivos: formas de protección, reivindicaciones de patente, búsqueda de patentes, plazos de presentación, finanzas de la empresa y rondas de inversión con valoración, VAN y TIR. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes, no asesoría jurídica ni financiera.",
+   "pt": "Seis laboratórios interativos: formas de proteção, reivindicações de patente, pesquisa de patentes, prazos de apresentação, finanças da empresa e rondas de investimento com avaliação, VAL e TIR. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos, não aconselhamento jurídico nem financeiro."
+  },
+  "doi": "10.5281/zenodo.25540647",
+  "repo": "https://github.com/campusia-emotionmaster/umh8713",
+  "titulo": {
+   "en": "umh8713: interactive labs for protecting intellectual property and starting up a company (EMOTION Erasmus Mundus Master)",
+   "es": "umh8713: interactive labs for protecting intellectual property and starting up a company (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8713: interactive labs for protecting intellectual property and starting up a company (EMOTION Erasmus Mundus Master)"
+  },
+  "url": "https://campusia-emotionmaster.github.io/umh8713/",
+  "version": "1.0.0"
+ },
+ "8714": {
+  "anio": 2026,
+  "desc": {
+   "en": "Six interactive labs: interdisciplinary teams, user research sample size, problem definition and Pareto prioritisation, ideation with a weighted matrix, prototype testing (SUS, NPS, Wilson intervals) and iteration with A/B testing. Simulated data, R code, challenges marked by code and an adaptive route; thresholds are teaching references.",
+   "es": "Seis laboratorios interactivos: equipos interdisciplinares, tamaño de muestra en investigación de usuarios, definición del problema y priorización de Pareto, ideación con matriz ponderada, prueba de prototipos (SUS, NPS, intervalos de Wilson) e iteración con pruebas A/B. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; los umbrales son referencias docentes.",
+   "pt": "Seis laboratórios interativos: equipas interdisciplinares, tamanho da amostra na investigação de utilizadores, definição do problema e priorização de Pareto, ideação com matriz ponderada, teste de protótipos (SUS, NPS, intervalos de Wilson) e iteração com testes A/B. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; os limiares são referências didáticas."
+  },
+  "doi": "10.5281/zenodo.25540671",
+  "repo": "https://github.com/campusia-emotionmaster/umh8714",
+  "titulo": {
+   "en": "umh8714: interactive labs for design thinking to problem solving (EMOTION Erasmus Mundus Master)",
+   "es": "umh8714: interactive labs for design thinking to problem solving (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8714: interactive labs for design thinking to problem solving (EMOTION Erasmus Mundus Master)"
+  },
+  "url": "https://campusia-emotionmaster.github.io/umh8714/",
+  "version": "1.0.0"
+ },
+ "8715": {
+  "anio": 2026,
+  "desc": {
+   "en": "Six interactive labs: market size (TAM, SAM, SOM), weighted SWOT, conversion funnel, cost per channel and optimal price, cash plan and funding need, decisions under risk and preparing the pitch. Simulated data, R code, challenges marked by code and an adaptive route; teaching models, not financial or legal advice.",
+   "es": "Seis laboratorios interactivos: tamaño de mercado (TAM, SAM, SOM), DAFO ponderado, embudo de clientes, coste por canal y precio óptimo, plan de tesorería y necesidad de financiación, decisión con riesgo y preparación de la exposición. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes, no asesoramiento financiero ni jurídico.",
+   "pt": "Seis laboratórios interativos: tamanho de mercado (TAM, SAM, SOM), SWOT ponderado, funil de clientes, custo por canal e preço ótimo, plano de tesouraria e necessidade de financiamento, decisão com risco e preparação da exposição. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos, não aconselhamento financeiro nem jurídico."
+  },
+  "doi": "10.5281/zenodo.25540682",
+  "repo": "https://github.com/campusia-emotionmaster/umh8715",
+  "titulo": {
+   "en": "umh8715: interactive labs for business plan and entrepreneurship (EMOTION Erasmus Mundus Master)",
+   "es": "umh8715: interactive labs for business plan and entrepreneurship (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8715: interactive labs for business plan and entrepreneurship (EMOTION Erasmus Mundus Master)"
+  },
+  "url": "https://campusia-emotionmaster.github.io/umh8715/",
+  "version": "1.0.0"
+ },
+ "8716": {
+  "anio": 2026,
+  "desc": {
+   "en": "Six interactive labs supporting the Final Master's Project: project planning with critical path, literature review (PRISMA funnel, Cohen's kappa), statistics of experimental data, calibration curves with LOD, LOQ and dilutions, splitting and readability of the thesis, and preparing the defence. Simulated data, R code, challenges marked by code and an adaptive route; it does not replace the research work, the thesis or the defence.",
+   "es": "Seis laboratorios interactivos de apoyo al Trabajo Fin de Máster: planificación con ruta crítica, revisión bibliográfica (embudo PRISMA, kappa de Cohen), estadística de los datos experimentales, curvas de calibración con LOD, LOQ y diluciones, reparto y legibilidad de la memoria y preparación de la defensa. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; no sustituye el trabajo de investigación, la memoria ni la defensa.",
+   "pt": "Seis laboratórios interativos de apoio ao Trabalho Final de Mestrado: planeamento com caminho crítico, revisão bibliográfica (funil PRISMA, kappa de Cohen), estatística dos dados experimentais, curvas de calibração com LOD, LOQ e diluições, divisão e legibilidade da memória e preparação da defesa. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; não substitui o trabalho de investigação, a memória nem a defesa."
+  },
+  "doi": "10.5281/zenodo.25540691",
+  "repo": "https://github.com/campusia-emotionmaster/umh8716",
+  "titulo": {
+   "en": "umh8716: interactive labs for final master's project (EMOTION Erasmus Mundus Master)",
+   "es": "umh8716: interactive labs for final master's project (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8716: interactive labs for final master's project (EMOTION Erasmus Mundus Master)"
+  },
+  "url": "https://campusia-emotionmaster.github.io/umh8716/",
+  "version": "1.0.0"
  }
 }
