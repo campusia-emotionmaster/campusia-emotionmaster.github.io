@@ -100,5 +100,22 @@
    "es": "Ocho laboratorios interactivos: perfil toxicológico y margen de seguridad, fototoxicidad, genotoxicidad, irritación y sensibilización, absorción dérmica, evaluación in vivo, métodos in silico y validación de ensayos. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes, no asesoría regulatoria.",
    "pt": "Oito laboratórios interativos: perfil toxicológico e margem de segurança, fototoxicidade, genotoxicidade, irritação e sensibilização, absorção dérmica, avaliação in vivo, métodos in silico e validação de ensaios. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos, não aconselhamento regulatório."
   }
+ },
+ "8712": {
+  "url": "https://campusia-emotionmaster.github.io/umh8712/",
+  "repo": "https://github.com/campusia-emotionmaster/umh8712",
+  "doi": "10.5281/zenodo.25537991",
+  "version": "1.0.0",
+  "anio": 2026,
+  "titulo": {
+   "en": "umh8712: interactive labs for New technologies in skin care product design and development (EMOTION Erasmus Mundus Master)",
+   "es": "umh8712: interactive labs for New technologies in skin care product design and development (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8712: interactive labs for New technologies in skin care product design and development (EMOTION Erasmus Mundus Master)"
+  },
+  "desc": {
+   "en": "Eight interactive labs: market trends, organ-on-a-chip, hypotheses and experimental design, artificial intelligence, formulation optimisation, nanotechnology, release of the active and the skin microbiome. Simulated data, R code, challenges marked by code and an adaptive route; teaching models, not regulatory advice.",
+   "es": "Ocho laboratorios interactivos: tendencias del mercado, órgano en un chip, hipótesis y diseño experimental, inteligencia artificial, optimización de la formulación, nanotecnología, liberación del activo y microbioma de la piel. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes, no asesoría regulatoria.",
+   "pt": "Oito laboratórios interativos: tendências do mercado, órgão num chip, hipóteses e desenho experimental, inteligência artificial, otimização da formulação, nanotecnologia, libertação do ativo e microbioma da pele. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos, não aconselhamento regulatório."
+  }
  }
 }
