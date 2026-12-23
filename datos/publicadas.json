@@ -33,6 +33,91 @@
   "url": "https://campusia-emotionmaster.github.io/umh8696/",
   "version": "1.0.0"
  },
+ "8697": {
+  "anio": 2026,
+  "desc": {
+   "en": "Six interactive labs: attrition and cost across R&D phases, screening assay quality (Z', positive predictive value), potency and selectivity (Cheng-Prusoff, therapeutic index), preclinical sample size and power, effect in a clinical trial (ARR, RRR, NNT) and precision and recall of a literature search. Simulated data, R code, challenges marked by code and an adaptive route; teaching models, not real R&D data.",
+   "es": "Seis laboratorios interactivos: desgaste y coste en las fases de I+D, calidad de un ensayo de cribado (Z', valor predictivo positivo), potencia y selectividad (Cheng-Prusoff, índice terapéutico), tamaño de muestra y potencia preclínicos, efecto en un ensayo clínico (RAR, RRR, NNT) y precisión y exhaustividad de una búsqueda bibliográfica. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes, no datos reales de I+D.",
+   "pt": "Seis laboratórios interativos: desgaste e custo nas fases de I&D, qualidade de um ensaio de rastreio (Z', valor preditivo positivo), potência e seletividade (Cheng-Prusoff, índice terapêutico), tamanho de amostra e potência pré-clínicos, efeito num ensaio clínico (RAR, RRR, NNT) e precisão e exaustividade de uma pesquisa bibliográfica. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos, não dados reais de I&D."
+  },
+  "doi": "10.5281/zenodo.25575650",
+  "repo": "https://github.com/campusia-emotionmaster/umh8697",
+  "titulo": {
+   "en": "umh8697: interactive labs for understanding R&D (EMOTION Erasmus Mundus Master)",
+   "es": "umh8697: interactive labs for understanding R&D (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8697: interactive labs for understanding R&D (EMOTION Erasmus Mundus Master)"
+  },
+  "url": "https://campusia-emotionmaster.github.io/umh8697/",
+  "version": "1.0.0"
+ },
+ "8698": {
+  "anio": 2026,
+  "desc": {
+   "en": "Six interactive labs: molecular formula, molar mass and degrees of unsaturation; acidity, pKa and ionisation by pH; first-order kinetics and temperature; moles, limiting reagent and yield; thin-layer and column chromatography; extraction and recrystallisation. Simulated data, R code, challenges marked by code and an adaptive route; teaching models that do not replace laboratory work or safety training.",
+   "es": "Seis laboratorios interactivos: fórmula molecular, masa molar y grados de insaturación; acidez, pKa e ionización según el pH; cinética de primer orden y temperatura; moles, reactivo limitante y rendimiento; cromatografía en capa fina y en columna; extracción y recristalización. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes que no sustituyen el trabajo de laboratorio ni la formación en seguridad.",
+   "pt": "Seis laboratórios interativos: fórmula molecular, massa molar e graus de insaturação; acidez, pKa e ionização segundo o pH; cinética de primeira ordem e temperatura; moles, reagente limitante e rendimento; cromatografia em camada fina e em coluna; extração e recristalização. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos que não substituem o trabalho de laboratório nem a formação em segurança."
+  },
+  "doi": "10.5281/zenodo.25575652",
+  "repo": "https://github.com/campusia-emotionmaster/umh8698",
+  "titulo": {
+   "en": "umh8698: interactive labs for organic chemistry: theory and practice (EMOTION Erasmus Mundus Master)",
+   "es": "umh8698: interactive labs for organic chemistry: theory and practice (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8698: interactive labs for organic chemistry: theory and practice (EMOTION Erasmus Mundus Master)"
+  },
+  "url": "https://campusia-emotionmaster.github.io/umh8698/",
+  "version": "1.0.0"
+ },
+ "8699": {
+  "anio": 2026,
+  "desc": {
+   "en": "Six interactive labs: which regime applies to a product, consumer safety (exposure and margin of safety), ingredient list and concentration limits, evidence behind a claim, risk and class of a medical device, and timelines and access for a medicine. Simulated data, R code, challenges marked by code and an adaptive route; teaching models, not legal or regulatory advice.",
+   "es": "Seis laboratorios interactivos: qué régimen se aplica a un producto, seguridad del consumidor (exposición y margen de seguridad), lista de ingredientes y límites de concentración, pruebas que respaldan una declaración, riesgo y clase de un producto sanitario, y plazos y acceso de un medicamento. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes, no asesoramiento jurídico ni regulatorio.",
+   "pt": "Seis laboratórios interativos: que regime se aplica a um produto, segurança do consumidor (exposição e margem de segurança), lista de ingredientes e limites de concentração, provas que sustentam uma alegação, risco e classe de um dispositivo médico, e prazos e acesso de um medicamento. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos, não aconselhamento jurídico nem regulamentar."
+  },
+  "doi": "10.5281/zenodo.25575658",
+  "repo": "https://github.com/campusia-emotionmaster/umh8699",
+  "titulo": {
+   "en": "umh8699: interactive labs for regulation of cosmetics, drugs and medical devices (EMOTION Erasmus Mundus Master)",
+   "es": "umh8699: interactive labs for regulation of cosmetics, drugs and medical devices (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8699: interactive labs for regulation of cosmetics, drugs and medical devices (EMOTION Erasmus Mundus Master)"
+  },
+  "url": "https://campusia-emotionmaster.github.io/umh8699/",
+  "version": "1.0.0"
+ },
+ "8700": {
+  "anio": 2026,
+  "desc": {
+   "en": "Six interactive labs: expected value of an R&D project, absolute versus comparative risk-benefit, cost-effectiveness (ICER, net monetary benefit), budget impact, pricing and reimbursement, and uncertainty (acceptability curve). Simulated data, products and prices, R code, challenges marked by code and an adaptive route; teaching models, not real prices or reimbursement decisions.",
+   "es": "Seis laboratorios interactivos: valor esperado de un proyecto de I+D, riesgo-beneficio absoluto y comparativo, coste-efectividad (RCEI, beneficio monetario neto), impacto presupuestario, precio y financiación, e incertidumbre (curva de aceptabilidad). Datos, productos y precios simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes, no precios reales ni decisiones de financiación.",
+   "pt": "Seis laboratórios interativos: valor esperado de um projeto de I&D, risco-benefício absoluto e comparativo, custo-efetividade (RCEI, benefício monetário líquido), impacto orçamental, preço e comparticipação, e incerteza (curva de aceitabilidade). Dados, produtos e preços simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos, não preços reais nem decisões de comparticipação."
+  },
+  "doi": "10.5281/zenodo.25575664",
+  "repo": "https://github.com/campusia-emotionmaster/umh8700",
+  "titulo": {
+   "en": "umh8700: interactive labs for value assessment and market access (EMOTION Erasmus Mundus Master)",
+   "es": "umh8700: interactive labs for value assessment and market access (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8700: interactive labs for value assessment and market access (EMOTION Erasmus Mundus Master)"
+  },
+  "url": "https://campusia-emotionmaster.github.io/umh8700/",
+  "version": "1.0.0"
+ },
+ "8701": {
+  "anio": 2026,
+  "desc": {
+   "en": "Six interactive labs supporting the workshop on the skin care market: growth and share of a market, investment areas of a company, marketing funnel, readability of an English text (Flesch), honest risk figures and web positioning. Simulated data, R code, challenges marked by code and an adaptive route; teaching models that do not write or mark the workshop article.",
+   "es": "Seis laboratorios interactivos de apoyo al taller sobre el mercado de la salud de la piel: crecimiento y cuota de un mercado, áreas de inversión de una empresa, embudo de marketing, legibilidad de un texto en inglés (Flesch), cifras de riesgo honestas y posicionamiento web. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes que no escriben ni corrigen el artículo del taller.",
+   "pt": "Seis laboratórios interativos de apoio ao workshop sobre o mercado da saúde da pele: crescimento e quota de um mercado, áreas de investimento de uma empresa, funil de marketing, legibilidade de um texto em inglês (Flesch), valores de risco honestos e posicionamento web. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos que não escrevem nem corrigem o artigo do workshop."
+  },
+  "doi": "10.5281/zenodo.25575666",
+  "repo": "https://github.com/campusia-emotionmaster/umh8701",
+  "titulo": {
+   "en": "umh8701: interactive labs for introduction to markets for cosmetic products, dermatological drugs and medical devices (EMOTION Erasmus Mundus Master)",
+   "es": "umh8701: interactive labs for introduction to markets for cosmetic products, dermatological drugs and medical devices (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8701: interactive labs for introduction to markets for cosmetic products, dermatological drugs and medical devices (EMOTION Erasmus Mundus Master)"
+  },
+  "url": "https://campusia-emotionmaster.github.io/umh8701/",
+  "version": "1.0.0"
+ },
  "8708": {
   "anio": 2026,
   "desc": {
@@ -184,6 +269,23 @@
    "pt": "umh8716: interactive labs for final master's project (EMOTION Erasmus Mundus Master)"
   },
   "url": "https://campusia-emotionmaster.github.io/umh8716/",
+  "version": "1.0.0"
+ },
+ "8720": {
+  "anio": 2026,
+  "desc": {
+   "en": "Six interactive labs: power and sample size, dropouts and analysis populations, multiple testing and false positives, benefit and risk reported honestly (ARR, NNT, NNH), publication bias, and rare risks with the rule of three. Simulated data, R code, challenges marked by code and an adaptive route; teaching models that do not analyse real trials or write the report.",
+   "es": "Seis laboratorios interactivos: potencia y tamaño de la muestra, abandonos y poblaciones de análisis, contrastes múltiples y falsos positivos, beneficio y riesgo declarados con honestidad (RAR, NNT, NNH), sesgo de publicación y riesgos poco frecuentes con la regla de tres. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes que no analizan ensayos reales ni redactan el informe.",
+   "pt": "Seis laboratórios interativos: potência e tamanho da amostra, abandonos e populações de análise, testes múltiplos e falsos positivos, benefício e risco comunicados com honestidade (RAR, NNT, NNH), viés de publicação e riscos pouco frequentes com a regra de três. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos que não analisam ensaios reais nem redigem o relatório."
+  },
+  "doi": "10.5281/zenodo.25575668",
+  "repo": "https://github.com/campusia-emotionmaster/umh8720",
+  "titulo": {
+   "en": "umh8720: interactive labs for critical analysis of clinical trials (EMOTION Erasmus Mundus Master)",
+   "es": "umh8720: interactive labs for critical analysis of clinical trials (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8720: interactive labs for critical analysis of clinical trials (EMOTION Erasmus Mundus Master)"
+  },
+  "url": "https://campusia-emotionmaster.github.io/umh8720/",
   "version": "1.0.0"
  }
 }
