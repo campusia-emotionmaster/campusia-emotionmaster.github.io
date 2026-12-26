@@ -16,6 +16,23 @@
   "url": "https://campusia-emotionmaster.github.io/umh8694/",
   "version": "1.0.0"
  },
+ "8695": {
+  "anio": 2026,
+  "desc": {
+   "en": "Six interactive labs: diversity of the skin microbiota (Shannon and Simpson indices), culture and plate counts with exponential growth, biofilms (log reduction, MBEC, crystal-violet cut-off), cytokines (ELISA standard curve, dilution, flow cytometry), gene expression by quantitative PCR (2^-ddCt) and wound closure in a scratch assay. Simulated data, R code, challenges marked by code and an adaptive route; teaching models that do not diagnose, guide treatment or interpret real experiments.",
+   "es": "Seis laboratorios interactivos: diversidad de la microbiota de la piel (índices de Shannon y Simpson), cultivo y recuento en placa con crecimiento exponencial, biopelículas (reducción logarítmica, CMEB, corte del cristal violeta), citocinas (recta patrón de un ELISA, dilución, citometría de flujo), expresión génica por PCR cuantitativa (2^-ddCt) y cierre de una herida en un ensayo de rascado. Datos simulados, código en R, retos corregidos por código y ruta adaptativa; modelos docentes que no diagnostican, no orientan tratamientos ni interpretan experimentos reales.",
+   "pt": "Seis laboratórios interativos: diversidade da microbiota da pele (índices de Shannon e Simpson), cultura e contagem em placa com crescimento exponencial, biofilmes (redução logarítmica, CMEB, corte do violeta de cristal), citocinas (reta padrão de um ELISA, diluição, citometria de fluxo), expressão génica por PCR quantitativa (2^-ddCt) e fecho de uma ferida num ensaio de arranhão. Dados simulados, código em R, desafios corrigidos por código e rota adaptativa; modelos didáticos que não diagnosticam, não orientam tratamentos nem interpretam experiências reais."
+  },
+  "doi": "10.5281/zenodo.25667957",
+  "repo": "https://github.com/campusia-emotionmaster/umh8695",
+  "titulo": {
+   "en": "umh8695: interactive labs for pathological mechanisms of skin disorders (EMOTION Erasmus Mundus Master)",
+   "es": "umh8695: interactive labs for pathological mechanisms of skin disorders (EMOTION Erasmus Mundus Master)",
+   "pt": "umh8695: interactive labs for pathological mechanisms of skin disorders (EMOTION Erasmus Mundus Master)"
+  },
+  "url": "https://campusia-emotionmaster.github.io/umh8695/",
+  "version": "1.0.0"
+ },
  "8696": {
   "anio": 2026,
   "desc": {
